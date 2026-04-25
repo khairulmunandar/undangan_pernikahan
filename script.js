@@ -349,34 +349,4 @@ sections.forEach(s => navObserver.observe(s));
 /* Set initial active nav */
 updateActiveNav(0);
 
-/* ══════════════════════════════════════════════
-   9. WISH FORM
-══════════════════════════════════════════════ */
-function submitWish() {
-  const name = document.getElementById('wishName').value;
-  const message = document.getElementById('wishMessage').value;
-  const attend = document.getElementById('wishAttend').value;
 
-  if (!name || !message || !attend) {
-    alert('Mohon lengkapi semua kolom');
-    return;
-  }
-
-  /* Store wish data (in production, send to server) */
-  const wishData = {
-    name,
-    message,
-    attend,
-    timestamp: new Date().toISOString()
-  };
-
-  console.log('Wish submitted:', wishData);
-
-  /* Show success message */
-  alert('Terima kasih! Ucapan Anda telah kami terima.');
-
-  /* Clear form */
-  document.getElementById('wishName').value = '';
-  document.getElementById('wishMessage').value = '';
-  document.getElementById('wishAttend').value = '';
-}

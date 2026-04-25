@@ -1004,91 +1004,6 @@ img {
 }
 
 /* ══════════════════════════════════════════════
-   SECTION 7 — WISH / RSVP
-══════════════════════════════════════════════ */
-.section--wish {
-  background: var(--cream);
-  background-image:
-    radial-gradient(ellipse at top right, rgba(201,169,110,0.08) 0%, transparent 50%),
-    radial-gradient(ellipse at bottom left, rgba(201,169,110,0.06) 0%, transparent 50%);
-  padding-bottom: 100px;
-}
-
-.wish__form {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  max-width: 500px;
-  margin: 2rem auto;
-  padding: 2rem;
-  background: rgba(255,255,255,0.6);
-  border: 1px solid rgba(201,169,110,0.2);
-  border-radius: 4px;
-  backdrop-filter: blur(4px);
-}
-
-.wish__input-group {
-  display: flex;
-  flex-direction: column;
-}
-
-.wish__input,
-.wish__textarea,
-.wish__select {
-  padding: 0.9rem 1rem;
-  border: 1px solid rgba(201,169,110,0.3);
-  border-radius: 2px;
-  background: var(--white);
-  color: var(--text);
-  font-family: var(--ff-sans);
-  font-size: 0.95rem;
-  transition: border-color 0.3s;
-}
-
-.wish__input:focus,
-.wish__textarea:focus,
-.wish__select:focus {
-  outline: none;
-  border-color: var(--gold);
-  box-shadow: 0 0 0 2px rgba(201,169,110,0.1);
-}
-
-.wish__textarea {
-  resize: vertical;
-  font-family: var(--ff-sans);
-  line-height: 1.6;
-}
-
-.wish__btn {
-  padding: 1rem;
-  background: linear-gradient(135deg, var(--gold-dark) 0%, var(--gold) 100%);
-  color: var(--white);
-  border: none;
-  border-radius: 2px;
-  font-family: var(--ff-sans);
-  font-size: 0.9rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  cursor: pointer;
-  transition: all 0.3s;
-  margin-top: 0.5rem;
-}
-
-.wish__btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(201,169,110,0.3);
-}
-
-.wish__btn:active {
-  transform: translateY(0);
-}
-
-.wish__info {
-  margin-top: 1.5rem;
-}
-
-/* ══════════════════════════════════════════════
    BOTTOM NAVIGATION
 ══════════════════════════════════════════════ */
 .bottom-nav {
@@ -1183,8 +1098,6 @@ body {
 
 @media (max-width: 600px) {
   html { font-size: 14px; }
-  .section--wish { padding: 4rem 0 100px; }
-  .wish__form { padding: 1.5rem; margin: 1.5rem auto; }
   .event__grid { gap: 1.5rem; }
 }
 
@@ -1204,8 +1117,6 @@ body {
   .hero__content { padding: 1.5rem 1rem; }
   .container { padding: 0 1rem; }
   
-  .wish__form { padding: 1rem; margin: 1rem auto; }
-  .wish__input, .wish__textarea, .wish__select { font-size: 16px; }
   .bottom-nav { height: 65px; }
   .main { padding-bottom: 75px; }
 }
